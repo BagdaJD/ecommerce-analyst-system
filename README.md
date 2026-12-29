@@ -1,22 +1,22 @@
 # ecommerce-analyst-system
-Система, котрая выдает отчет по полученным данным, изображая некуоторую сводку по прибыльности, доходам, расходам и т.д
+A system that generates reports based on input data, providing a summary of profitability, revenue, expenses, etc.
 
-В дальнейшем, можно будет использовать для аналитики и добавить визуализацию.
+In the future, it can be expanded for further analytics and include data visualization.
 
 
-#Initializing
+# Initializing
 uv init
 uv add --dev pyright pytest ruff
 uv sync --locked
 uv sync
 
-#Ruff Linter
+# Ruff Linter
 uv run ruff check .
-uv run ruff check -fix
+uv run ruff check --fix
 uv run ruff format --check .
 uv run ruff format .
 
 
-#Typing with tests
+# Type checking and tests
 uv run pyright
 uv run pytest
