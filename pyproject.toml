@@ -3,9 +3,11 @@ name = "ecommerce-analytics-system"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
+
 authors = [
     { email = "bagdasar.aydinyan2006@gmail.com" }
 ]
+
 requires-python = ">=3.14"
 dependencies = []
 
@@ -48,6 +50,7 @@ exclude = [
     ".venv",
     "__pycache__"
 ]
+
 typeCheckingMode = "basic"
 pythonVersion = "3.14"
 reportMissingTypeStubs = false
