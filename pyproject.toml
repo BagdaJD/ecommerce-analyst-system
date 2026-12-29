@@ -1,5 +1,5 @@
 [project]
-name = "ecommerce-analyst-system"
+name = "ecommerce-analytics-system"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,7 +10,7 @@ requires-python = ">=3.14"
 dependencies = []
 
 [project.scripts]
-ecommerce-analyst-system = "ecommerce_analyst_system:main"
+ecommerce-analytics-system = "ecommerce_analytics_system.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
@@ -25,12 +25,11 @@ dev = [
 
 
 [tool.ruff]
-target-version = "py312"
+target-version = "py314"
 line-length = 100
 exclude = [
     ".venv",
     "__pycache__",
-    "migrations",
     "dist",
     "build",
 ]
@@ -47,9 +46,8 @@ indent-style = "space"
 include = ["src"]
 exclude = [
     ".venv",
-    "__pycache__",
-    "migrations",
+    "__pycache__"
 ]
 typeCheckingMode = "basic"
-pythonVersion = "3.12"
+pythonVersion = "3.14"
 reportMissingTypeStubs = false
